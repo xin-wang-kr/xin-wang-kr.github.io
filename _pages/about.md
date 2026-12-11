@@ -126,7 +126,7 @@ Cognitive Applications, BU. This is my first time to submit research grant appli
   </div>
   <div class="project-info" style="flex:1;min-width:220px;">
     <h3><a href="https://xin-wang-kr.github.io/VizTrust-CHI25/">VizTrust: A Visual Analytics Tool for Capturing User Trust Dynamics in Human-AI Communication</a></h3>
-    <p><strong>Authors:</strong> <b>Xin Wang</b>, Stephanie Tulk Jesso, Sadamori Kojaku, David M. Neyens, Min Sun Kim</p>
+    <p><strong>Role: </strong> First author</p>
     <p><strong>Venue:</strong> ACM CHI 2025</p>
     <p><strong>Short description:</strong> A real-time visual analytics tool that leverages a multi-agent collaboration system grounded with human-computer trust theory to capture and analyze user trust dynamics in human-agent communication.</p>
   </div>
@@ -139,7 +139,7 @@ Cognitive Applications, BU. This is my first time to submit research grant appli
   </div>
   <div class="project-info" style="flex:1;min-width:220px;">
     <h3><a href="https://cui.acm.org/workshops/CHI2024/wp-content/uploads/2024/04/User-Trust-Modeling-in-Conversational-User-Interface-Based-onWord-Embedding-Bias.pdf">User Trust Modeling in Conversational User Interface Based on Word Embedding Bias</a></h3>
-    <p><strong>Authors:</strong> <b>Xin Wang</b>, Sadamori Kojaku</p>
+    <p><strong>Role: </strong> First author</p>
     <p><strong>Venue:</strong> CUI workshop at ACM CHI 2024</p>
     <p><strong>Short description:</strong> A user trust modeling framework based on vector space model established by user utterances.</p>
   </div>
@@ -152,7 +152,7 @@ Cognitive Applications, BU. This is my first time to submit research grant appli
   </div>
   <div class="project-info" style="flex:1;min-width:220px;">
     <h3><a href="https://xin-wang-kr.github.io/px-collection-AI-chatbot/">Co-Designing an AI Chatbot to Improve Patient Experience in the Hospital: A human-centered design case study of a collaboration between a hospital, a university, and ChatGPT</a></h3>
-    <p><strong>Authors:</strong> <b>Xin Wang</b>, Samer M Abubaker, Grace T Babalola, Stephanie Tulk Jesso</p>
+    <p><strong>Role: </strong> First author</p>
     <p><strong>Venue:</strong> ACM CHI 2024</p>
     <p><strong>Short description:</strong> A AI chatbot is co-designed for real-time hospital setting to improve patient experience. This is my human factor course project that I led.</p>
   </div>
