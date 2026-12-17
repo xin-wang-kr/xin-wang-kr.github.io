@@ -50,6 +50,7 @@ As an Instructor at [GEC academy](https://www.gecacademy.com/), I have taught Ac
 -->
 
 # News
+* Dec 2026, our paper on __multi-agent discussion__ was accepted by __ICLR conference 2027__. (Acceptance rate:  24%) Congratulation to __Sadamori__! 🎉 [[link](https://arxiv.org/abs/2609.38324)]
 * Aug 2026, won __Third Place__ with team in __Code Quality Jam 2026 at Adobe Research__ (Working Project: Self-improving Agent). 🎉 Surprising!
 * Jun 2026, joining __Adobe Research__ as __Research Scientist Intern__. 
 * Jan 2026, served as __Associate Chair__ for __CHI'26 Poster Track__.
